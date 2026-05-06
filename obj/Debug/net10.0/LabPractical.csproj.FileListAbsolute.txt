@@ -1,0 +1,4 @@
+C:\Users\RADHIKA\source\repos\LabPractical\LabPractical\obj\Debug\net10.0\LabPractical.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RADHIKA\source\repos\LabPractical\LabPractical\obj\Debug\net10.0\LabPractical.AssemblyInfoInputs.cache
+C:\Users\RADHIKA\source\repos\LabPractical\LabPractical\obj\Debug\net10.0\LabPractical.AssemblyInfo.cs
+C:\Users\RADHIKA\source\repos\LabPractical\LabPractical\obj\Debug\net10.0\LabPractical.csproj.CoreCompileInputs.cache
